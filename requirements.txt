@@ -1,0 +1,26 @@
+# FastAPI Framework
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
+# OCR & Image Processing
+pytesseract>=0.3.10
+pdf2image>=1.16.3
+Pillow>=10.0.0
+opencv-python>=4.8.0
+pyzbar>=0.1.9
+
+# Text Processing & Fuzzy Matching
+rapidfuzz>=3.5.0
+
+# Digital Signature Verification
+pyhanko==0.20.1
+pyhanko-certvalidator==0.24.1
+cryptography==41.0.7
+asn1crypto==1.5.1
+
+# HTTP Requests (for QR verification)
+requests>=2.31.0
+
+# Optional: for better performance
+numpy>=1.24.0

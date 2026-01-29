@@ -1,0 +1,112 @@
+{
+    "version": "1.2",
+    "documents": [
+        {
+            "doc_type": "IJAZAH",
+            "enabled": true,
+            "title_keywords": [
+                "IJAZAH",
+                "SURAT TANDA TAMAT BELAJAR"
+            ],
+            "required_entities": [
+                "FAKULTAS",
+                "JURUSAN",
+                "PROGRAM_STUDI",
+                "GELAR",
+                "TANGGAL LULUS"
+            ],
+            "score_threshold": 80
+        },
+        {
+            "doc_type": "SERTIFIKAT",
+            "enabled": true,
+            "title_keywords": [
+                "SERTIFIKAT",
+                "CERTIFICATE"
+            ],
+            "required_entities": [
+                "NAMA",
+                "INSTITUSI",
+                "GELAR",
+                "TAHUN_LULUS"
+            ],
+            "score_threshold": 80
+        },
+        {
+            "doc_type": "SK_CPNS",
+            "enabled": true,
+            "title_keywords": [
+                "KEPUTUSAN MENTERI AGAMA REPUBLIK INDONESIA",
+                "PENGANGKATAN",
+                "CALON PEGAWAI NEGERI SIPIL"
+            ],
+            "required_entities": [
+                "Nama",
+                "NIP",
+                "Kebutuhan Jabatan",
+                "Unit Kerja"
+            ],
+            "score_threshold": 80
+        },
+        {
+            "doc_type": "SK_PNS",
+            "enabled": true,
+            "title_keywords": [
+                "KEPUTUSAN MENTERI AGAMA REPUBLIK INDONESIA",
+                "PENGANGKATAN",
+                "PEGAWAI NEGERI SIPIL"
+            ],
+            "required_entities": [
+                "NIP",
+                "JABATAN",
+                "UNIT_KERJA"
+            ],
+            "score_threshold": 80
+        },
+        {
+            "doc_type": "SK_JF",
+            "enabled": true,
+            "title_keywords": [
+                "KEPUTUSAN MENTERI AGAMA REPUBLIK INDONESIA",
+                "PENGANGKATAN",
+                "JABATAN FUNGSIONAL"
+            ],
+            "required_entities": [
+                "NIP",
+                "JABATAN",
+                "UNIT_KERJA"
+            ],
+            "score_threshold": 80
+        },
+        {
+            "doc_type": "SK_TUGAS_BELAJAR",
+            "enabled": true,
+            "title_keywords": [
+                "KEMENTERIAN AGAMA REPUBLIK INDONESIA",
+                "KEPUTUSAN PEMBERIAN TUGAS BELAJAR"
+            ],
+            "required_entities": [
+                "NIP",
+                "JABATAN",
+                "PROGRAM_STUDI"
+            ],
+            "score_threshold": 75
+        },
+        {
+            "doc_type": "KTP",
+            "enabled": true,
+            "title_keywords": [
+                "PROVINSI|PROVNS"
+            ],
+            "required_entities": [
+                "NIK",
+                "NAMA",
+                "TANGGAL_LAHIR",
+                "JENIS_KELAMIN",
+                "AGAMA",
+                "PEKERJAAN"
+            ],
+            "score_threshold": 85
+        }
+    ]
+}

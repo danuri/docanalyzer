@@ -1,0 +1,35 @@
+version: "3.8"
+
+services:
+  docanalyzer-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: docanalyzer-api
+    ports:
+      - "8000:8000"
+    volumes:
+      # Mount app code for development (optional, comment out for production)
+      - ./app:/app/app
+      # Mount data and rules
+      - ./app/data:/app/app/data
+      - ./app/rules:/app/app/rules
+      - ./app/certs:/app/app/certs
+      # Temporary files
+      - /tmp/docanalyzer:/tmp
+    environment:
+      - PYTHONUNBUFFERED=1
+      - TESSDATA_PREFIX=/usr/share/tesseract-ocr/5/tessdata
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/docs"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    networks:
+      - docanalyzer-network
+
+networks:
+  docanalyzer-network:
+    driver: bridge
